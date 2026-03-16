@@ -1,0 +1,43 @@
+{
+  "name": "ibabich88i/sorted-linked-list",
+  "description": "Sorted linked list package",
+  "license": "Unlicense",
+  "type": "library",
+  "keywords": [
+    "linked-list",
+    "data-structure",
+    "sorted"
+  ],
+  "authors": [
+    {
+      "name": "OleksandrBabich",
+      "email": "ibabich88i@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Oleksandr\\SortedList\\": "src/"
+    },
+    "exclude-from-classmap": [
+      "/tests/"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Oleksandr\\SortedList\\Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": "^8.3"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "config": {
+    "sort-packages": true,
+    "preferred-install": "dist"
+  }
+}
